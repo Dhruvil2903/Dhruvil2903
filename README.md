@@ -17,7 +17,7 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 I’m currently working on **TaskFlow Web App**
+- 🔭 I’m currently working on **e-commerce-platform**
 - 🌱 I’m currently learning **Spring AI, Cloud deployment**
 - 👯 I’m looking to collaborate on **full-stack web development projects using Spring Boot and React**
 - 💬 Ask me about **Java, Spring Boot, React, REST APIs, and Full Stack Development**
